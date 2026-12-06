@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+data/hf_cache/
+data/raw/
+checkpoints/

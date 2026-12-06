@@ -1,0 +1,5 @@
+Split,Held-Out OOD Topic,ID Classes,ID Train,ID Val,ID Test,OOD Test
+ag_news_holdout_scitech,Sci/Tech,3,76500,13500,5700,1900
+ag_news_holdout_business,Business,3,76500,13500,5700,1900
+20ng_near_holdout_mac,comp.sys.mac.hardware,19,8838,1560,6892,370
+20ng_far_holdout_space,sci.space,19,8817,1556,6886,376
